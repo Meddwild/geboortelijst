@@ -72,12 +72,38 @@ function syncOpenDialog() {
 
 // ---------- rendering ----------
 
+// Polaroids in the header: { src, caption } per baby. Without src, a "foto volgt" placeholder is shown.
+function renderPhotos(photos) {
+  document.querySelectorAll('.polaroid').forEach((fig) => {
+    const photo = photos[Number(fig.dataset.photo)];
+    fig.hidden = !photo;
+    if (!photo) return;
+    const img = fig.querySelector('img');
+    const empty = fig.querySelector('.polaroid-empty');
+    const caption = photo.caption || '';
+    fig.querySelector('figcaption').textContent = caption;
+    img.alt = caption ? `Foto van ${caption}` : 'Babyfoto';
+    if (photo.src) {
+      img.onerror = () => { img.hidden = true; empty.hidden = false; };
+      if (img.getAttribute('src') !== photo.src) img.src = photo.src;
+      img.hidden = false;
+      empty.hidden = true;
+    } else {
+      img.hidden = true;
+      empty.hidden = false;
+    }
+  });
+}
+
 function renderHeader() {
   const c = state.config;
   document.title = c.title || 'Geboortelijst';
   $('title').textContent = c.title || 'Geboortelijst';
   $('subtitle').textContent = c.subtitle || '';
+  $('date').textContent = c.date || '';
+  $('date').hidden = !c.date;
   $('intro').textContent = c.intro || '';
+  renderPhotos(Array.isArray(c.photos) ? c.photos : []);
   if (c.heroImage) $('heroArt').src = c.heroImage;
   $('heroArt').hidden = c.heroImage === '';
 }

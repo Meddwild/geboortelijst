@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420">
+  <!-- Tiled background for the header: little groups of gold and white dots, like the birth card. -->
+  <g fill="#ecd27a">
+    <circle cx="40" cy="60" r="3"/><circle cx="48" cy="70" r="2"/><circle cx="36" cy="72" r="1.6"/>
+    <circle cx="380" cy="40" r="2.6"/><circle cx="388" cy="34" r="1.8"/>
+    <circle cx="300" cy="300" r="3"/><circle cx="310" cy="294" r="2"/><circle cx="308" cy="308" r="2.2"/>
+    <circle cx="470" cy="230" r="2.2"/>
+    <circle cx="120" cy="380" r="2.6"/><circle cx="128" cy="388" r="1.6"/>
+  </g>
+  <g fill="#ffffff" opacity=".55">
+    <circle cx="200" cy="110" r="2.4"/><circle cx="208" cy="102" r="1.8"/><circle cx="194" cy="100" r="1.4"/>
+    <circle cx="440" cy="140" r="2.4"/><circle cx="446" cy="150" r="1.6"/>
+    <circle cx="70" cy="240" r="2.2"/><circle cx="78" cy="248" r="1.6"/>
+    <circle cx="250" cy="200" r="1.8"/>
+    <circle cx="420" cy="370" r="2.4"/><circle cx="428" cy="362" r="1.6"/>
+  </g>
+</svg>

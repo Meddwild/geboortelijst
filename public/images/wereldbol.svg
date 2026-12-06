@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-label="Gouden wereldbol met dieren">
+  <!-- Line-art globe (open at the bottom, like the birth card) with animals walking over the top. -->
+  <defs>
+    <clipPath id="globe-clip"><circle cx="300" cy="310" r="178"/></clipPath>
+  </defs>
+  <g fill="none" stroke="#ecd27a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke-width="3" d="M196.8,457.4 A180,180 0 1 1 403.2,457.4"/>
+    <g clip-path="url(#globe-clip)">
+      <!-- Greenland -->
+      <path d="M168,160 L200,150 L222,162 L214,190 L198,214 L184,222 L176,200 L162,184 Z"/>
+      <!-- North America, east coast -->
+      <path d="M100,212 L120,215 L140,205 L150,222 L165,232 L160,252 L150,262 L156,282 L146,300 L132,318 L124,332 L104,340"/>
+      <!-- Scandinavia -->
+      <path d="M282,212 L292,186 L306,176 L318,180 L310,196 L304,214 L298,226 L288,226 Z"/>
+      <!-- Great Britain -->
+      <path d="M262,224 L270,214 L273,230 L265,238 Z"/>
+      <!-- Europe and Asia, with Arabia and India -->
+      <path d="M262,262 L270,248 L264,238 L278,230 L292,238 L306,232 L318,222 L330,206 L350,196 L372,186 L400,178 L432,180 L462,190 L500,206 L500,240 L480,240 L462,252 L452,270 L440,282 L446,300 L438,314 L430,334 L424,348 L416,330 L410,312 L398,304 L404,320 L392,334 L378,338 L368,318 L360,300 L352,292 L340,290 L334,276 L318,276 L310,268 L304,282 L296,268 L284,264 L276,276 L262,276 Z"/>
+      <!-- Africa -->
+      <path d="M258,300 L276,290 L300,292 L322,296 L340,298 L352,312 L364,330 L376,342 L370,360 L360,380 L350,410 L338,436 L326,448 L316,438 L308,410 L304,384 L290,368 L270,362 L254,346 L250,322 Z"/>
+      <!-- Madagascar -->
+      <path d="M370,410 L377,401 L381,418 L374,431 Z"/>
+      <!-- South America -->
+      <path d="M140,388 L162,378 L188,384 L200,398 L194,420 L180,440 L168,470 L156,480 L150,456 L146,430 L136,410 Z"/>
+    </g>
+  </g>
+
+  <!-- Animals: drawn with their feet at (0,0), facing right, then placed on the globe's edge.
+       Details (ears, eyes, giraffe spots) are cut out in the header green. -->
+  <g fill="#ecd27a" stroke="none">
+    <!-- lion cub -->
+    <g transform="translate(143.3,219.5) rotate(-60)">
+      <ellipse cx="-2" cy="-22" rx="20" ry="8.5"/>
+      <path d="M-19,-21 L-13,-21 L-14,0 L-18.5,0Z M-9,-19 L-4,-19 L-5,0 L-9,0Z M6,-19 L11,-19 L12,0 L8,0Z M13,-21 L18,-21 L19.5,0 L15,0Z"/>
+      <path d="M-21,-24 Q-33,-28 -31,-40" stroke="#ecd27a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <circle cx="-31" cy="-41" r="3.4"/>
+      <path d="M19,-41 L23,-37 L28,-40 L29,-34 L34,-32 L31,-27 L34,-22 L28,-21 L26,-15 L21,-19 L15,-16 L14,-22 L9,-24 L13,-29 L11,-35 L16,-35 Z"/>
+      <circle cx="25" cy="-28" r="6.5" fill="#64996f"/>
+      <circle cx="26" cy="-28" r="5"/>
+    </g>
+    <!-- elephant -->
+    <g transform="translate(193.6,163.6) rotate(-36) scale(.82)">
+      <path d="M-38,0 L-38,-22 C-50,-30 -50,-62 -24,-68 C-4,-74 18,-72 28,-66 C34,-74 52,-76 58,-62 C62,-54 62,-44 60,-34 C60,-22 62,-12 66,-8 C68,-6 68,-2 64,-2 C56,-4 52,-16 52,-30 L48,-32 C44,-30 40,-28 36,-26 L36,0 L27,0 L26,-16 L22,-16 L21,0 L12,0 L11,-18 C0,-22 -14,-22 -14,-18 L-15,0 L-24,0 L-25,-14 L-28,-14 L-29,0 Z"/>
+      <path d="M33,-63 C22,-60 21,-40 35,-35" stroke="#64996f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <circle cx="47" cy="-55" r="2" fill="#64996f"/>
+      <path d="M-46,-44 Q-53,-36 -51,-24" stroke="#ecd27a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- monkey -->
+    <g transform="translate(256.2,134.4) rotate(-14)">
+      <ellipse cx="0" cy="-18" rx="14" ry="7" transform="rotate(-8 0 -18)"/>
+      <path d="M-10,-14 L-13,-6 L-11,0 M-5,-14 L-4,0 M9,-19 L12,0 M13,-19 L17,0" stroke="#ecd27a" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13,-20 C-26,-28 -22,-48 -11,-44" stroke="#ecd27a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="18" cy="-27" r="7.5"/>
+      <ellipse cx="24" cy="-25" rx="4" ry="3.2"/>
+      <circle cx="14" cy="-32" r="2.8"/>
+      <circle cx="20" cy="-29" r="1.3" fill="#64996f"/>
+    </g>
+    <!-- bear -->
+    <g transform="translate(312.6,129.4) rotate(4) scale(.8)">
+      <ellipse cx="0" cy="-24" rx="30" ry="17"/>
+      <ellipse cx="-10" cy="-36" rx="14" ry="8"/>
+      <rect x="-27" y="-18" width="12" height="18" rx="4"/>
+      <rect x="-12" y="-18" width="11" height="17" rx="4"/>
+      <rect x="10" y="-18" width="11" height="17" rx="4"/>
+      <rect x="21" y="-18" width="12" height="18" rx="4"/>
+      <ellipse cx="31" cy="-27" rx="13" ry="10"/>
+      <ellipse cx="43" cy="-24" rx="7" ry="5"/>
+      <circle cx="27" cy="-37" r="4.5"/>
+      <circle cx="35" cy="-30" r="1.6" fill="#64996f"/>
+    </g>
+    <!-- giraffe -->
+    <g transform="translate(376.5,146) rotate(25)">
+      <path d="M-26,-60 C-26,-66 -18,-70 -6,-70 L6,-73 L25,-117 C28,-122 34,-122 38,-118 L48,-110 C50,-106 46,-103 42,-104 L36,-106 L22,-58 C20,-52 14,-50 10,-50 L-18,-50 C-24,-50 -26,-54 -26,-60 Z"/>
+      <path d="M-25,-54 L-19,-54 L-20,0 L-24,0Z M-15,-52 L-9,-52 L-10,0 L-14,0Z M6,-52 L12,-52 L14,0 L10,0Z M14,-54 L20,-54 L22,0 L18,0Z"/>
+      <path d="M29,-118 L27,-127 M34,-119 L34,-128 M-26,-60 L-32,-40" stroke="#ecd27a" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="27" cy="-128" r="2.2"/><circle cx="34" cy="-129" r="2.2"/>
+      <ellipse cx="25" cy="-112" rx="5" ry="2.4" transform="rotate(-30 25 -112)"/>
+      <circle cx="-32" cy="-39" r="2.4"/>
+      <g fill="#64996f">
+        <circle cx="-14" cy="-62" r="3.2"/><circle cx="-2" cy="-58" r="2.8"/><circle cx="-18" cy="-55" r="2.2"/>
+        <circle cx="12" cy="-66" r="2.6"/><circle cx="18" cy="-82" r="2.4"/><circle cx="24" cy="-96" r="2"/>
+        <circle cx="38" cy="-113" r="1.5"/>
+      </g>
+    </g>
+    <!-- kangaroo -->
+    <g transform="translate(432.4,186.6) rotate(47)">
+      <path d="M-36,0 C-26,-4 -16,-8 -10,-12 C-14,-22 -10,-34 0,-40 C6,-44 10,-48 12,-52 C12,-58 16,-60 20,-58 L30,-52 C31,-49 28,-47 25,-48 L18,-48 C16,-42 14,-36 14,-30 L18,-28 L19,-25 L13,-26 C12,-20 10,-14 8,-10 L18,-3 L20,0 Z"/>
+      <path d="M14,-58 L11,-69 L18,-60 Z M17,-58 L17,-68 L21,-59 Z"/>
+      <circle cx="21" cy="-54" r="1.3" fill="#64996f"/>
+    </g>
+    <!-- deer -->
+    <g transform="translate(462.7,230.7) rotate(64)">
+      <path d="M-22,-36 C-22,-44 -12,-46 0,-45 L10,-46 L22,-62 C24,-66 28,-67 31,-65 L40,-60 C42,-57 39,-55 36,-56 L30,-57 L20,-36 C18,-32 14,-30 10,-30 L-16,-30 C-20,-30 -22,-32 -22,-36 Z"/>
+      <path d="M-20,-32 L-15,-32 L-16,0 L-19,0Z M-12,-31 L-7,-31 L-8,0 L-11,0Z M8,-31 L13,-31 L14.5,0 L11,0Z M14,-32 L19,-32 L20.5,0 L17,0Z"/>
+      <path d="M26,-66 L22,-78 L17,-84 M22,-78 L27,-86 M24,-72 L30,-75 M29,-66 L31,-79 L28,-86 M31,-79 L36,-85" stroke="#ecd27a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="24" cy="-63" rx="5" ry="2.2" transform="rotate(-25 24 -63)"/>
+      <path d="M-22,-40 L-26,-44" stroke="#ecd27a" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="32" cy="-61" r="1.3" fill="#64996f"/>
+    </g>
+  </g>
+  <!-- a few sparkles, like the card -->
+  <g fill="#ecd27a">
+    <circle cx="96" cy="120" r="3"/><circle cx="106" cy="128" r="2"/><circle cx="92" cy="132" r="1.6"/>
+    <circle cx="520" cy="300" r="3"/><circle cx="530" cy="292" r="2"/><circle cx="528" cy="308" r="1.6"/>
+  </g>
+  <g fill="#ffffff" opacity=".6">
+    <circle cx="520" cy="96" r="2.4"/><circle cx="528" cy="104" r="1.6"/>
+    <circle cx="70" cy="330" r="2.4"/><circle cx="78" cy="338" r="1.6"/>
+  </g>
+</svg>

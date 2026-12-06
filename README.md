@@ -122,9 +122,24 @@ As soon as anyone has contributed to a gift, "Ik koop het zelf" disappears for t
 
 ## Header picture
 
-The two elephants at the top are `public/images/olifantje.svg`. To use a different picture, put it in `public/images/` and set `"heroImage": "images/your-picture.png"` in `config.json`. Set it to `""` to hide the picture.
+The header follows the birth card: a light watercolour green background with gold and white dots, the names in handwriting, and a row of gold animals on a wavy line.
 
-The jungle decorations (leaves, hot-air balloon, dotted flight route, baby giraffe and lion cub) are `jungle-leaves.svg`, `hot-air-balloon.svg`, `route-plane.svg`, `giraffe.svg` and `lion.svg` in `public/images/`. Colours and fonts are set at the top of `public/style.css`.
+* **Names, date and text** are set in `config.json`: `title` (the names), `date` (shown in gold under the animals; set it to `""` to hide it), `subtitle` and `intro`.
+* **The animal parade** is `public/images/dierenparade.svg`. The globe from the front of the card is also available: set `"heroImage": "images/wereldbol.svg"` in `config.json` (it takes more height). To use your own picture, put it in `public/images/` and set `"heroImage": "images/your-picture.png"`. Set it to `""` to hide the picture.
+* **Baby photos (polaroids):** the two polaroids show "foto volgt" (photo coming) until you add a photo. Put the photos in `public/images/babys/` (square photos work best, e.g. `alessia.jpg`), then fill in `src` in `config.json`:
+
+  ```json
+  "photos": [
+    { "src": "images/babys/alessia.jpg", "caption": "Alessia" },
+    { "src": "images/babys/lana.jpg", "caption": "Lana" }
+  ]
+  ```
+
+  `caption` is the handwritten name under the photo. An online image link works too. Remove `photos` (or set it to `[]`) to hide the polaroids. On Railway, the photos are part of the code: put them on GitHub and Railway redeploys automatically.
+* **The dots** in the background are `public/images/sparkles.svg`.
+* **Colours and fonts** are set at the top of `public/style.css`. The header green is `--hero`, and the gold is `--gold`, used only on the green.
+
+The older jungle pictures (`olifantje.svg`, `jungle-leaves.svg`, `hot-air-balloon.svg`, `route-plane.svg`, `giraffe.svg`, `lion.svg`) are no longer used. You can delete them or keep them.
 
 ## How it works for guests
 

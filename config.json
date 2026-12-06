@@ -1,9 +1,14 @@
 {
-  "title": "Geboortelijst van onze tweeling",
-  "subtitle": "Twee kleine avonturiers op komst, verwacht in het voorjaar",
+  "title": "Alessia & Lana",
+  "date": "01.02.2027",
+  "subtitle": "",
   "intro": "Ons grootste avontuur begint binnenkort! Wat fijn dat je aan ons denkt. Hieronder vind je cadeautjes waar we (dubbel) blij mee zouden zijn: koop een volledig cadeau of draag een deeltje bij via overschrijving.",
-  "heroImage": "images/olifantje.svg",
   "beneficiary": "Mitch en Delphine",
   "iban": "BE39001588988019",
+  "heroImage": "images/dierenparade.svg",
+  "photos": [
+    { "src": "", "caption": "Alessia" },
+    { "src": "", "caption": "Lana" }
+  ],
   "bic": ""
 }

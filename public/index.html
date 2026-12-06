@@ -5,30 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Geboortelijst</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sofia&family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 </head>
 <body>
   <header class="hero" id="hero">
-    <!-- decoration -->
-    <img class="deco deco-leaves-left" src="images/jungle-leaves.svg" alt="" aria-hidden="true">
-    <img class="deco deco-leaves-right" src="images/jungle-leaves.svg" alt="" aria-hidden="true">
-    <img class="deco deco-balloon" src="images/hot-air-balloon.svg" alt="" aria-hidden="true">
-    <img class="deco deco-route" src="images/route-plane.svg" alt="" aria-hidden="true">
-    <img class="deco deco-giraffe" src="images/giraffe.svg" alt="" aria-hidden="true">
-    <img class="deco deco-lion" src="images/lion.svg" alt="" aria-hidden="true">
-
     <div class="hero-inner">
-      <img class="hero-art" id="heroArt" src="images/olifantje.svg" alt="" width="420" height="230">
-      <p class="eyebrow">Geboortelijst · ons grootste avontuur</p>
-      <h1 id="title">…</h1>
-      <p class="subtitle" id="subtitle"></p>
-      <p class="intro" id="intro"></p>
+      <!-- two polaroids (photos set in config.json → "photos") -->
+      <figure class="polaroid polaroid-left" data-photo="0" hidden>
+        <div class="polaroid-img"><img alt="" hidden><span class="polaroid-empty">📷<br>foto volgt</span></div>
+        <figcaption></figcaption>
+      </figure>
+      <div class="hero-center">
+        <p class="eyebrow">Geboortelijst</p>
+        <h1 id="title">…</h1>
+        <img class="hero-art" id="heroArt" src="images/dierenparade.svg" alt="" width="720" height="150">
+        <p class="hero-date" id="date" hidden></p>
+        <p class="subtitle" id="subtitle"></p>
+        <p class="intro" id="intro"></p>
+      </div>
+      <figure class="polaroid polaroid-right" data-photo="1" hidden>
+        <div class="polaroid-img"><img alt="" hidden><span class="polaroid-empty">📷<br>foto volgt</span></div>
+        <figcaption></figcaption>
+      </figure>
     </div>
 
     <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 40 C 200 10, 380 70, 620 42 S 1060 6, 1260 38 S 1400 50, 1440 36 V80 H0Z" fill="var(--grass)"/>
+      <path d="M0 40 C 200 10, 380 70, 620 42 S 1060 6, 1260 38 S 1400 50, 1440 36 V80 H0Z" fill="var(--hero-light)"/>
       <path d="M0 58 C 240 34, 460 84, 720 56 S 1180 30, 1440 60 V80 H0Z" fill="var(--bg)"/>
     </svg>
   </header>
@@ -52,7 +56,7 @@
   </main>
 
   <footer class="footer">
-    <img src="images/jungle-leaves.svg" alt="" aria-hidden="true" class="footer-leaf">
+    <p class="footer-dots" aria-hidden="true">· · ·</p>
     <p>Op naar ons grootste avontuur · bedankt om aan ons te denken 💛</p>
   </footer>
 

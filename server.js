@@ -106,8 +106,8 @@ function giftStatus(gift, contributions) {
 }
 
 function publicConfig(config) {
-  const { title, subtitle, intro, heroImage, beneficiary, iban, bic } = config;
-  return { title, subtitle, intro, heroImage, beneficiary, iban, bic };
+  const { title, subtitle, date, intro, heroImage, photos, beneficiary, iban, bic } = config;
+  return { title, subtitle, date, intro, heroImage, photos, beneficiary, iban, bic };
 }
 
 function newReference() {
